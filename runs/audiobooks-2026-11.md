@@ -217,3 +217,40 @@ Prose pipeline (no screenplay): attribute.mjs sends each chapter to Sonnet throu
 - the-summer-i-said-yes | 12 tracks (title + 11 ch) | 204.1 min | cast: NARR=bm_lewis (484), MIRNA=af_heart (365), IVA=af_nova (110), MARTA=bf_emma (107), LUKA=am_liam (106), ILIC=bf_lily (77), TOMAS=bm_george (68), MOTHER=bf_alice (35), TOMAZ=am_michael (11), DULCE=af_jessica (7), JASNA=af_sky (3), TEACHER=bf_isabella (2), COUSIN=am_puck (1), SUIT=am_onyx (1), STRAGGLER=am_echo (1), CONCEICAO=af_river (1), DESK=af_bella (1), DOCTOR=am_eric (1) | speaker-check: ch04 non-NARR segments 40-49 (Marta Vidal / Mirna / mother): found the mother's lines in ch04 (7) and ch06 (14) wrongly tagged Mrs Ilic (the shopkeeper); relabelled them Mother in attributed ch-04/ch-06, re-rendered ch04+ch06 and re-joined; ch04 now correct
 
 Fixes after the speaker check: marmalade ch07 (Clerk lines were Alan Prew), unscheduled-review ch02 and ch05 (the first-person narrator Ada was tagged Narrator and Cataloguer), summer-i-said-yes ch04 and ch06 (the mother was tagged Mrs Ilic); each re-rendered and re-joined. Only one chapter per book was checked, so other misattributions may remain in the long books. build.mjs maps one name to one voice per book, so a name shared by two people needs the attributed JSON edited by hand. attribute.mjs writes all-narrator FALLBACK files on dropped words, cut streams or limits; none were left at the end (2026-12-01 21:10).
+
+## Single-voice redo of the 22 Taleidea books (REQ-0037, 2026-12)
+
+The English audio of 22 Taleidea books was re-rendered with one randomly drawn Kokoro voice per book (VibeTTS local, $0). Soother and kids visual stories and the-iron-tide-2 keep several voices; the 35 books that were already single-voice are untouched. The attributed segments were reused.
+
+Per book: voice, speed, tracks, old -> new minutes.
+
+- nell-and-the-lost-property-office: bf_lily, speed 0.9, 9 tracks, 80.6 -> 85.3 min
+- bruno-and-the-very-quiet-snow: af_bella, speed 0.9, 2 tracks, 4.0 -> 3.8 min
+- the-caravan-on-cinder-lane: af_sarah, speed 1.0, 2 tracks, 15.6 -> 14.1 min
+- the-clockmakers-last-appointment: am_liam, speed 1.0, 2 tracks, 12.6 -> 11.1 min
+- the-country-that-wasnt-there: af_nicole, speed 1.0, 2 tracks, 14.7 -> 19.6 min
+- the-night-the-numbers-drifted: af_nova, speed 1.0, 2 tracks, 15.9 -> 15.5 min
+- the-ten-minute-call: bm_fable, speed 1.0, 2 tracks, 13.6 -> 13.2 min
+- the-three-hundred-missing-years: bf_alice, speed 1.0, 2 tracks, 14.4 -> 13.7 min
+- three-minutes-at-the-staff-meeting: af_sarah, speed 1.0, 2 tracks, 13.8 -> 12.4 min
+- who-says-the-first-number: af_kore, speed 1.0, 2 tracks, 13.4 -> 12.6 min
+- the-hedge-kings-debt: af_aoede, speed 1.0, 13 tracks, 198.7 -> 178.7 min
+- the-weather-archive: af_alloy, speed 1.0, 11 tracks, 207.6 -> 213.4 min
+- the-other-kitchen: am_fenrir, speed 1.0, 14 tracks, 193.3 -> 174.8 min
+- second-shift-on-halden-station: af_sky, speed 1.0, 11 tracks, 184.8 -> 166.6 min
+- the-last-train-to-kessling-pier: am_eric, speed 1.0, 11 tracks, 193.6 -> 164.6 min
+- encore-at-the-blue-anchor: bm_daniel, speed 1.0, 14 tracks, 196.0 -> 179.9 min
+- the-summer-i-said-yes: bf_isabella, speed 1.0, 12 tracks, 204.1 -> 187.4 min
+- a-ticket-to-montreal: am_puck, speed 1.0, 11 tracks, 211.4 -> 195.1 min
+- the-unscheduled-review: am_santa, speed 1.0, 17 tracks, 234.0 -> 227.3 min
+- the-woman-who-kept-the-time: am_echo, speed 1.0, 18 tracks, 240.6 -> 239.9 min
+- the-saltglass-heir: am_michael, speed 1.0, 13 tracks, 241.9 -> 249.9 min
+- murder-at-the-marmalade-fair: af_river, speed 1.0, 13 tracks, 243.3 -> 217.6 min
+
+- Backups of the multi-voice audio and result.json: C:/ab/<slug>/drama/multivoice-backup/ (one per book; do not delete).
+- the-country-that-wasnt-there: af_nicole reads slowly (117 wpm against 145-209 for the others), hence 14.7 -> 19.6 min. No duplicated passages. The user chose to keep it.
+- the-last-train-to-kessling-pier track 9 is 25% shorter than before. All segment files exist and the pace is even, and a local whisper transcript on 2026-12-13 found no missing passage (97.9% of words matched): it is a faster voice, not lost text.
+- Most books are 3-15% shorter (the old drama read the narrator at 0.95). Nell and Bruno run at 0.9. the-weather-archive and the-saltglass-heir are slightly longer, unexplained.
+- The user decided the pace is fine as long as each book has one voice; no re-renders for pace.
+- Transcript check 2026-12-13 (faster-whisper small.en): Kessling track 9 and Marmalade track 10 contain the whole text. The other tracks were not transcribed.
+- Not verified: nobody has listened.
