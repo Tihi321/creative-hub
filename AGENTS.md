@@ -3,6 +3,7 @@
 This folder connects the user's creative tools (Scriptorium, Book Translator, VN Studio, Pixel Studio, Chiptune Studio, VibeTTS, ComfyUI, the ACP proxy (local Gufo, Strata and Llama.cpp models)). `README.md` is the map; `services.json` is the registry.
 
 - For any request to make a book, translation, art, music, voices or a visual novel from an idea, use the `make-visual-novel` skill.
+- A book for Taleidea (idea fables) or Tale Library (every other book) follows `C:\projects\Personal\taleidea\docs\content-rules.md`. Read it before `add_story`; its section 9 says which fields to set (`format`, `line`, `lineRef`, `byline`). Once Scriptorium has published the book, bring it into the apps with `add-book` from the taleidea repo (its README, "Write a new book").
 - For a short film, cartoon or video from an idea or a book, use the `make-video` skill.
 - Video spends Flow credits: agree a budget first (default 150 per production); `scripts/video-plan.mjs` keeps the estimate and each call's `max_credits`.
 - Check and start services with `scripts\hub.ps1` (status, start, stop, build, logs). Never start Scriptorium without asking: it resumes its whole book factory and may spend on paid models.

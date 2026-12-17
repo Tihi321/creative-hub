@@ -3,6 +3,7 @@
 This folder connects the user's creative tools (Scriptorium, Book Translator, VN Studio, Cartoon Studio, Pixel Studio, Chiptune Studio, VibeTTS, ComfyUI, the ACP proxy (local Gufo, Strata and Llama.cpp models)). `README.md` is the map; `services.json` is the registry.
 
 - For any request to make a book, translation, art, music, voices or a visual novel from an idea, use the `make-visual-novel` skill.
+- A book for Taleidea (idea fables) or Tale Library (every other book) follows `C:\projects\Personal\taleidea\docs\content-rules.md`. Read it before `add_story`; its section 9 says which fields to set (`format`, `line`, `lineRef`, `byline`). Once Scriptorium has published the book, bring it into the apps with `add-book` from the taleidea repo (its README, "Write a new book").
 - For a short film, cartoon or video from an idea or a book, use the `make-video` skill.
 - For any request to make an educational game, a quiz, a course, a language-learning game or an Encarta/MindMaze-style game from a topic, use the `make-edu-game` skill (Edu Studio, port 7463). Voice allocation applies to its voices too (Gemini TTS within the free quota, VibeTTS for the rest).
 - For a cartoon episode or a cartoon series (cutout puppets, 5-10 min, hr/en), use the `make-cartoon` skill (Cartoon Studio, port 7465). Voice allocation applies.

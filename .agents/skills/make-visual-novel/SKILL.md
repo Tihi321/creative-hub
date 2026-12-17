@@ -58,6 +58,8 @@ Scriptorium, VN Studio and Book Translator have a provider `client` with the mod
 
 ## 1. Write the book (Scriptorium)
 
+**For Taleidea or Tale Library:** read `C:\projects\Personal\taleidea\docs\content-rules.md` first and follow it. For an inspired-by, sequel or ripped-from-the-news book, pass `line` and `lineRef` to `add_story` (the guide's section 9); Scriptorium then gives every agent that line's rules and checks the names to avoid. If the rules or notes changed, run `story-kit sync-scriptorium` in the taleidea repo first. After the book is published, use `add-book <slug>` in the taleidea repo.
+
 Two ways. Pick A unless the user wants it fast or Scriptorium is not available.
 
 **A. Scriptorium writes it** (best quality, slow: tens of minutes to hours).
