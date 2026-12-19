@@ -185,3 +185,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 ## Polish round 1 (REQ-0040, 2026-12-18)
 
 - No text change; only the `## Ids` table filled from the Production record. Audio unchanged.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/two-minutes-on-the-long-steps
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-science, literary
+- Revision id: 41450728-b65a-4c30-b940-a9c216a35e94; published at 2026-12-19T19:56:47.877Z
+- Audio: 1 chapter tracks, 12 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

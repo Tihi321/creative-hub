@@ -179,3 +179,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 ## Polish round 1 (REQ-0040, 2026-12-18)
 
 - No text change; only the `## Ids` table filled from the Production record. Audio unchanged.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-ride-before-the-revision
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-science, literary
+- Revision id: b375a527-a89b-4cc8-a064-24f3d1fdc3d1; published at 2026-12-19T19:55:00.500Z
+- Audio: 1 chapter tracks, 11 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

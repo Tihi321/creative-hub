@@ -180,3 +180,11 @@ Same as D: not in the book; no novella back-matter mechanism (see handoff.md T4)
 - `yarn.cmd add-book load-bearing --dry-run` (taleidea, branch TAL-0070_req-0038-books, fnm default alias dir on PATH, no local API): exit 0. `load-bearing  would import (audio complete, warnings: recently_changed; audio_ignored: title.mp3, .m3u)`, `dry run: valid, would upload and publish`. Summary: `1 books: imported 1, skipped 0; with audio 1; aligned tracks 0; epub uploaded 0, current 0, failed 0; published 0; warnings: not on list 0, list older 0`. No `idea_topic_missing`, `not_on_audio_list`, `audio_list_older` or `go_deeper_skipped`.
 - Read-only import: `story-kit import-scriptorium --data C:/Users/Infplane/Scriptorium/books --book load-bearing --out .claude/temp/packs` (exit 0, 28,983 words, audio 12/12), then `story-kit validate .claude/temp/packs/load-bearing --kit kit`: `OK load-bearing: 0 errors, 0 warnings, packHash sha256:7bead034631bc1b2b504c6c63c4d685be47e90af2b2da2e0bb6248c1fd8c08db` (exit 0).
 - Not verified: no `--prod`, no local upload, nobody has read or listened.
+
+## Published 2026-12-19
+
+- Live: https://app.talelibrary.com/read/load-bearing
+- Product: books; format novella; categories literary
+- Revision id: f8596871-3ddb-4798-b176-76f46498719e; published at 2026-12-19T20:05:30.572Z
+- Audio: 12 chapter tracks, 146 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

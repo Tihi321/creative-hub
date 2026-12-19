@@ -152,3 +152,12 @@ Polish 1 (2026-12-19, backups `.claude/temp/REQ-0039/polish1/`): D3 resolved: ch
 
 - 2026-12-19: audio-library lists 83 books with audio. `add-book the-work-of-staying --dry-run` exit 0 (taleidea on branch `TAL-0071_series-and-content-notes`, dry run only): "would import (audio complete, warnings: recently_changed; audio_ignored: result.json, the-work-of-staying-title.mp3, the-work-of-staying.m3u)", "dry run: valid, would upload and publish"; 1 imported, with audio 1. Read-only import (`story-kit import-scriptorium`, out `.claude/temp/REQ-0039/polish1/packs`): 12/12 chapters, 12/12 audio, categories dystopian-futures + literary, byline Mara Kestrel, minAge 16, series `what-kind-of-world` index 1; blurb in `text/en.json` starts "Book 1 of What Kind of World." (after polish 1). packHash sha256:f13c82ba... (before polish: 5f32ad95...).
 - The real `add-book` waits for TAL-0071: age_band 16+ would shelve the book as a children's book today.
+
+## Published 2026-12-19
+
+- Live: https://app.talelibrary.com/read/the-work-of-staying
+- Product: books; format novella; categories dystopian-futures, literary
+- Revision id: 8ea3c6f1-dc40-4fdd-9c81-cbf9551e5aea; published at 2026-12-19T20:23:29.915Z
+- Audio: 12 chapter tracks, 172 min; EPUB true
+- Series: What Kind of World (book 1 of 2); min age 16; content note set
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

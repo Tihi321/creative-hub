@@ -196,3 +196,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 
 - Front matter `words:` 1605 -> 1615 (recount of the story part). EPUB rebuilt; pack re-imported, validate 0 errors, 0 warnings. Audio unchanged.
 - Current packs copied to `creative-hub/.claude/temp/packs/<slug>` (the five changed fables); [n] marks in fable 3's pack are only in the debrief and answers.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-headline-on-the-long-steps
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-thinking, literary
+- Revision id: daee8aa7-6483-432c-b203-014c92fd085e; published at 2026-12-19T19:54:27.879Z
+- Audio: 1 chapter tracks, 12 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

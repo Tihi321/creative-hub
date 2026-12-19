@@ -171,3 +171,11 @@ Not verified: nobody has read the story or listened to anything (audio is task T
 ## T6 source follow-up
 
 No source change needed here: all five facts were confirmed at PubMed abstracts in T2.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/five-years-elsewhere
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-science, literary
+- Revision id: 36bcaa34-4c36-4f2c-8001-e0a9961f48be; published at 2026-12-19T19:46:03.098Z
+- Audio: 1 chapter tracks, 12 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

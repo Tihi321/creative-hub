@@ -195,3 +195,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 
 - How to use it tomorrow now reads "...ask what the result was compared with, and talk to a doctor about migraine; an average gain of about a day a month says little about how it will go for you." then the exact health line once, last (card K10). EPUB and reader rebuilt; audio re-rendered (chapter track 684 s); whisper window matches the new sentence; audio-library re-run; dry run exit 0 (list older 0); import + validate 0 errors, 0 warnings.
 - Current packs copied to `creative-hub/.claude/temp/packs/<slug>` (the five changed fables); [n] marks in fable 3's pack are only in the debrief and answers.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/one-day-back-a-month
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-science, literary
+- Revision id: 60247af8-ad35-43e3-8f19-8b68c2740af0; published at 2026-12-19T19:53:50.714Z
+- Audio: 1 chapter tracks, 11 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

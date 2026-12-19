@@ -189,3 +189,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - Audio re-rendered (same voice, speed 1.0, `narr-only.mjs`, `build.mjs plan/render/join`): chapter track 824 s (13.7 min). Whisper window check (small.en) matches the changed text. Not listened to by a person.
 - `add-book --dry-run` exit 0 with no list warnings after `audio-library.mjs`; import + `story-kit validate --kit kit`: 0 errors, 0 warnings. K12 (reviewed false positives only), K16 (health line once, last sentence of the third block) and the disclaimer count re-run: pass.
 - `## Ids` table filled from the Production record.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-ring-in-the-drawer
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-human-nature, literary
+- Revision id: 280778a2-d0f2-46d0-abfd-6116f8ffedc7; published at 2026-12-19T19:55:34.955Z
+- Audio: 1 chapter tracks, 14 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

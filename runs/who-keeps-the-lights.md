@@ -167,3 +167,12 @@ Polish 1 (2026-12-19, backups `.claude/temp/REQ-0039/polish1/`): D1 resolved by 
 
 - 2026-12-19: `add-book who-keeps-the-lights --dry-run` exit 0 (taleidea on branch `TAL-0071_series-and-content-notes`, dry run only): "would import (audio complete, warnings: recently_changed; audio_ignored: result.json, who-keeps-the-lights-title.mp3, who-keeps-the-lights.m3u)", "dry run: valid, would upload and publish". Read-only import (out `.claude/temp/REQ-0039/polish1/packs`): 12/12 chapters, 12/12 audio, dystopian-futures + literary, Mara Kestrel, minAge 16, series index 2; blurb in `text/en.json` starts "Book 2 of What Kind of World. The same people, the other road." packHash sha256:5b42ed74... (before polish: 9ddd2597...).
 - The real `add-book` waits for TAL-0071: age_band 16+ would shelve the book as a children's book today.
+
+## Published 2026-12-19
+
+- Live: https://app.talelibrary.com/read/who-keeps-the-lights
+- Product: books; format novella; categories dystopian-futures, literary
+- Revision id: 38a806d4-74ef-4e6b-84e4-aa4c86fe8168; published at 2026-12-19T20:32:15.551Z
+- Audio: 12 chapter tracks, 164 min; EPUB true
+- Series: What Kind of World (book 2 of 2); min age 16; content note set
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

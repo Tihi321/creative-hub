@@ -179,3 +179,11 @@ Not in the published book: Scriptorium has back matter only for the `idea-fable`
 - `yarn.cmd add-book the-bottom-of-the-curve --dry-run` (taleidea, branch TAL-0070_req-0038-books, fnm default alias dir on PATH, no local API): exit 0. `the-bottom-of-the-curve  would import (audio complete, warnings: recently_changed; audio_ignored: title.mp3, .m3u)`, `dry run: valid, would upload and publish`. Summary: `1 books: imported 1, skipped 0; with audio 1; aligned tracks 0; epub uploaded 0, current 0, failed 0; published 0; warnings: not on list 0, list older 0`. No `idea_topic_missing`, `not_on_audio_list`, `audio_list_older` or `go_deeper_skipped`.
 - Read-only import: `story-kit import-scriptorium --data C:/Users/Infplane/Scriptorium/books --book the-bottom-of-the-curve --out .claude/temp/packs` (exit 0, 30,381 words, audio 12/12), then `story-kit validate .claude/temp/packs/the-bottom-of-the-curve --kit kit`: `OK the-bottom-of-the-curve: 0 errors, 0 warnings, packHash sha256:a880d109362927c06d04ac9d59f2ec6c6cb5466d6372c77b07321926d4c75cce` (exit 0).
 - Not verified: no `--prod`, no local upload, nobody has read or listened.
+
+## Published 2026-12-19
+
+- Live: https://app.talelibrary.com/read/the-bottom-of-the-curve
+- Product: books; format novella; categories literary
+- Revision id: 358f8ce0-fb8b-4f5a-9fd5-32f385202971; published at 2026-12-19T20:14:03.832Z
+- Audio: 12 chapter tracks, 163 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

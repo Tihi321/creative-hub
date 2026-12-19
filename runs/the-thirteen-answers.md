@@ -188,3 +188,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - Audio re-rendered (same voice, speed 1.0, `narr-only.mjs`, `build.mjs plan/render/join`): chapter track 788 s (13.1 min). Whisper window check (small.en) matches the changed text. Not listened to by a person.
 - `add-book --dry-run` exit 0 with no list warnings after `audio-library.mjs`; import + `story-kit validate --kit kit`: 0 errors, 0 warnings. K12 (reviewed false positives only), K16 (health line once, last sentence of the third block) and the disclaimer count re-run: pass.
 - `## Ids` table filled from the Production record.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-thirteen-answers
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-human-nature, literary
+- Revision id: 3acc1c61-ca9a-42f0-80a2-102fd5cbc339; published at 2026-12-19T19:56:14.699Z
+- Audio: 1 chapter tracks, 13 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

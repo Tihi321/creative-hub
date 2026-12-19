@@ -188,3 +188,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - Audio re-rendered (same voice, speed 1.0, `narr-only.mjs`, `build.mjs plan/render/join`): chapter track 717 s (12.0 min). Whisper window check (small.en) matches the changed text. Not listened to by a person.
 - `add-book --dry-run` exit 0 with no list warnings after `audio-library.mjs`; import + `story-kit validate --kit kit`: 0 errors, 0 warnings. K12 (reviewed false positives only), K16 (health line once, last sentence of the third block) and the disclaimer count re-run: pass.
 - `## Ids` table filled from the Production record.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/forty-five-mornings-at-the-depot
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-science, literary
+- Revision id: 7eacf7f3-7f37-4ac0-b389-07fed2dbb29f; published at 2026-12-19T19:53:11.213Z
+- Audio: 1 chapter tracks, 12 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

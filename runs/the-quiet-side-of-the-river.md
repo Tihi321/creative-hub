@@ -280,3 +280,11 @@ Rebuild: EPUB and `out/reader` rebuilt (`rebuild-f.mts`).
 Audio: `narr-only.mjs` (cut at the afterword heading), `build.mjs plan`, `render 3 4 5 9 10`, `join` (VibeTTS 7723, am_michael, speed 1.0; 16 min of render). Re-rendered: ch03 14.7, ch04 17.0, ch05 17.8, ch09 16.6, ch10 17.4 min. Total 192.6 min (ch01 14.5, ch02 14.0, ch06 17.5, ch07 14.7, ch08 18.0, ch11 16.1, ch12 14.2 unchanged). 13 tracks and the m3u re-joined.
 Checks: segs.json has 0 hits for Sombor, Apatin, Dalj, "Croatian bank" and "research behind"; Lastovar 2, Velmar 3, Kestrovo 1. `node scripts/audio-library.mjs`: 81 with audio. Taleidea (TAL-0070): `import-scriptorium` into taleidea's `.claude/temp/packs` (32,489 words, audio 12/12), `validate --kit kit`: OK, 0 errors, 0 warnings, packHash sha256:014d9e768bd38f898d71d42196e399a3e82b76738b113a9ab9971fa4aa7449e2; `yarn.cmd add-book the-quiet-side-of-the-river --dry-run`: valid, would upload and publish (warnings recently_changed, audio_ignored). The stray pack in `creative-hub/.claude/temp/packs/the-quiet-side-of-the-river` is deleted.
 Not verified: nobody has read or listened; no --prod; not committed. No whisper re-check of the new names.
+
+## Published 2026-12-19
+
+- Live: https://app.talelibrary.com/read/the-quiet-side-of-the-river
+- Product: books; format novella; categories dystopian-futures, literary
+- Revision id: b7f6ef4e-5be2-4dd1-b9d3-11d04505c341; published at 2026-12-19T20:40:55.469Z
+- Audio: 12 chapter tracks, 192 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

@@ -183,3 +183,11 @@ T6 source follow-up (fact 4, WYSIATI). Result: CONFIRMED AT AN ACADEMIC SECONDAR
 - Derived outputs: `BookStore.buildEpubFile` (tsx, script `.claude/temp/REQ-0038/fix-bc/rebuild.mts`) rewrote `out/the-potters-new-cup.epub` and `out/reader/chapter-01.xhtml` (no "wikipedia" left there). `out/draft/` (pre-publish build) not touched by it and still shows the old source line. Backups: `.claude/temp/REQ-0038/fix-bc/the-potters-new-cup/`.
 - Audio: NOT re-rendered. Sources are not read aloud and no debrief paragraph changed.
 - taleidea (branch TAL-0070_req-0038-books): `yarn.cmd add-book the-potters-new-cup --dry-run` exit ok: `would import (audio complete, warnings: recently_changed: 0 h ago; audio_ignored: ...)`, `dry run: valid, would upload and publish`, summary `1 books: imported 1, skipped 0; with audio 1; ... warnings: not on list 0, list older 0`. `story-kit import-scriptorium` (read-only to .claude/temp/packs) + `story-kit validate`: OK, 0 errors, 0 warnings, packHash sha256:277e4009...; no "wikipedia" in the pack. Nothing committed, no --prod.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-potters-new-cup
+- Product: ideas; format idea-fable; categories ideas-business, ideas-fables, literary
+- Revision id: c35634f9-38a6-4649-961b-eec39cc2679a; published at 2026-12-19T19:47:39.032Z
+- Audio: 1 chapter tracks, 12 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.

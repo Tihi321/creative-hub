@@ -189,3 +189,11 @@ T6 source follow-up (fact 4, Shackel 2005). Result: CONFIRMED AT A SCHOLARLY REC
 - Derived outputs: `buildEpubFile` rewrote `out/the-bridge-and-the-oracle.epub` and `out/reader/chapter-01.xhtml`; `out/draft/` untouched (old text). Backups: `.claude/temp/REQ-0038/fix-bc/the-bridge-and-the-oracle/`.
 - Audio: NOT re-rendered. Only Sources and quiz answers changed; "The idea" and the other read-aloud paragraphs are identical.
 - taleidea (TAL-0070_req-0038-books): `add-book --dry-run`: `would import (audio complete, warnings: recently_changed: 0 h ago; audio_ignored: ...)`, `dry run: valid, would upload and publish`, `1 books: imported 1, skipped 0; with audio 1; ... warnings: not on list 0, list older 0`. import-scriptorium + `story-kit validate`: OK, 0 errors, 0 warnings, packHash sha256:f1482ce2...; no "wikipedia" in the pack. Nothing committed, no --prod.
+
+## Published 2026-12-19
+
+- Live: https://app.taleidea.com/read/the-bridge-and-the-oracle
+- Product: ideas; format idea-fable; categories ideas-fables, ideas-thinking, literary
+- Revision id: 14ca8145-2424-4744-a04e-ca6303fac074; published at 2026-12-19T19:48:12.353Z
+- Audio: 1 chapter tracks, 11 min; EPUB true
+- Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
