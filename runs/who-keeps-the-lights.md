@@ -50,16 +50,16 @@ Rule checks asked for by the director:
 |---|---|---|
 | Brenna | 36/39/49/76 | 76 (ch 11:92 "Seventy-six now"); eleven years on the ward in 2026 (ch 1:50, 3:123) |
 | Owen | 38/41/51/78 | 41 in August 2029 (ch 4:18); fifty-one (ch 8:20); 78 (ch 10:34); years at the firm: D2 |
-| Ilka | 7/10/20/47 | 7 (ch 2:84); ten (ch 5:120, "ten that year", and ch 6:134 "ten that May", 2030); twenty (ch 7:20 "twenty that autumn", ch 8:36); twenty-four in 2043 (ch 9:88); forty-seven (ch 10:32) |
+| Ilka | 7/10/20/47 | 7 (ch 2:84); ten (ch 5:120, "ten that year", and ch 6:134 "ten that May", 2030; resolved in polish 1: "ten that November", 2029); twenty (ch 7:20 "twenty that autumn", ch 8:36); twenty-four in 2043 (ch 9:88); forty-seven (ch 10:32) |
 | Margery | 68/71/81, d. 2043 at 85 | 81 (ch 7:78); first week of June 2043, eighty-five (ch 9:76); chair stood "seventeen years" (ch 3:189) |
 | Danny | 34/37/47/74 | forty-seven (ch 7:126); seventy-four (ch 10:116, 12:58); plant crew of three in 2039 (ch 7:138-142); at the plant for twenty-seven years in 2066 (ch 10:132, 11:114) |
 | Sol Veasey | 51/54/64, d. 2058 | 64 (ch 7:60); notes "nearly three years" after the announcement (ch 5:54); died 2058 (ch 9:90), "at eighty-three" (ch 10:16, correct: born 1975) |
-| Ivy Kell | 76/79 | windows dark in the third week of May after January 2030, i.e. 2030, not 2029 (ch 6:130; "nine years that May" in 2039, ch 7:46): D1 |
+| Ivy Kell | 76/79 | windows dark in the third week of May after January 2030, i.e. 2030, not 2029 (ch 6:130; "nine years that May" in 2039, ch 7:46): D1 (resolved in polish 1: November 2029) |
 | Lena Bryce | 44 (2029), 54 (2039) | 44 (ch 4:94); Karl born 1982 (ch 4:48, 5:26), pain twelve years from 2016, died last week of November 2028 (ch 4:48); no 2039 appearance |
 | Harriet Monk | 50 (2029) | "fifty years old" (ch 4:26), keeps her post, one honest sentence (ch 6:94) |
 | Aden Shore | 56 (2066) | 56 (ch 10:56) |
 | Jaro Lusk | 23 (2066) | 23 (ch 10:106, 10:132) |
-| Provision in force | early 2027 | Ilka and Sol speak of it as already in place from 2029; Ivy "used the Provision" 2030 |
+| Provision in force | early 2027 | Ilka and Sol speak of it as already in place from 2029; Ivy "used the Provision" 2030 (resolved in polish 1: November 2029) |
 | Announcement | late 2026 | day-room television, "the last week of November" (ch 3:99); board's email nine days later (ch 3:137); ward letter second week of January (ch 3:161) |
 
 ### S1 hits per chapter (all "ok")
