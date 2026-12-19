@@ -1,9 +1,9 @@
 ---
-status: in-progress
+status: done
 request: REQ-0038
 repos: [creative-hub, taleidea]
 branch: none (content production; commits only on the user's word)
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # REQ-0038: six books from the Gemini research chats
