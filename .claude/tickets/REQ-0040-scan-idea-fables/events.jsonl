@@ -1,0 +1,12 @@
+{"ts":"2026-12-18T15:51:16Z","actor":"implement","type":"implement.started","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"plan approved; kit on TAL-0070, no hub branch"}
+{"ts":"2026-12-18T15:51:44Z","actor":"implement","type":"slice.started","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"T1 record + T2 fact-check and kit","data":{"tasks":["T0","T1","T2"]}}
+{"ts":"2026-12-18T16:09:28Z","actor":"implement","type":"slice.done","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"T1 recorded; 7 cards frozen, 3 facts flagged; kit on TAL-0070","data":{"tasks":["T0","T1","T2"]}}
+{"ts":"2026-12-18T16:09:51Z","actor":"implement","type":"slice.started","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"T3-T5: gated on REQ-0038 novellas leaving drafting","data":{"tasks":["T3","T4","T5"]}}
+{"ts":"2026-12-18T19:06:36Z","actor":"implement","type":"slice.done","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"7 fables published, audio rendered, 7 dry runs pass","data":{"tasks":["T3","T4","T5"]}}
+{"ts":"2026-12-18T19:06:36Z","actor":"implement","type":"verify.passed","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"stages, health line, K12 grep, m3u, cap 0 re-checked by orchestrator"}
+{"ts":"2026-12-18T19:07:09Z","actor":"implement","type":"changelog.written","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"changelog for 7 published fables; status stays in-progress"}
+{"ts":"2026-12-18T20:30:00Z","actor":"director-scribe","type":"checker.verdict","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"FAIL: fable 3 stair-climbing claim in rewrite and quiz Q3; minor slips 3-7; polish round 1 started"}
+{"ts": "2026-12-18T19:39:26Z", "actor": "worker", "type": "polish.round1.done", "request": "REQ-0040", "ticket": "REQ-0040-scan-idea-fables", "detail": "checker findings fixed in 5 fables; 5 audios re-rendered; whisper ok; dry runs + validate ok; K12/K16/name check ok"}
+{"ts": "2026-12-18T20:20:15Z", "actor": "worker", "type": "polish.round2.done", "request": "REQ-0040", "ticket": "REQ-0040-scan-idea-fables", "detail": "A, B, C done"}
+{"ts":"2026-12-18T18:50:00Z","actor":"director-scribe","type":"checker.verdict","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"PASS after polish round 2"}
+{"ts":"2026-12-18T18:50:30Z","actor":"director-scribe","type":"ticket.done","request":"REQ-0040","ticket":"REQ-0040-scan-idea-fables","detail":"checks pass; user read/listen and T7 pending"}

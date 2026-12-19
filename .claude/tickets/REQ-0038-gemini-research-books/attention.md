@@ -1,0 +1,11 @@
+## A-001 Book F names real cities: replace or waive
+- status: answered
+- asked: 2026-12-19 07:51
+- by: director
+- why: checker FAIL: book F (The Quiet Side of the River) names Osijek on 9 lines and Zagreb once; F's frozen rule says no real town
+- options:
+  - Invent a town: replace Osijek with an invented town and Zagreb with 'the capital', rebuild, re-render the 6 audio chapters (local, $0, about 1-2 h)
+  - Waive the no-real-town rule for F
+- recommendation: Invent a town
+- default: none; P8 and P9 proceed on the recommendation
+- answer: Invent a town: replace Osijek with an invented town and Zagreb with 'the capital', rebuild, re-render the 6 audio chapters. (2026-12-19 07:58 local)

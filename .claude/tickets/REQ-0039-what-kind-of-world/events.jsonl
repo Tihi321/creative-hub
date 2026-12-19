@@ -1,0 +1,2 @@
+{"ts":"2026-12-18T00:00:00Z","actor":"director-scribe","type":"plan.created","request":"REQ-0039","ticket":"REQ-0039-what-kind-of-world","detail":"planner drafted the series plan (two books, four eras)","data":{"books":2,"eras":4}}
+{"ts":"2026-12-18T00:00:00Z","actor":"director-scribe","type":"plan.approved","request":"REQ-0039","ticket":"REQ-0039-what-kind-of-world","detail":"user approved the plan; start waits for REQ-0038 novellas"}
