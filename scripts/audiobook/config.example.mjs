@@ -7,4 +7,7 @@ export default {
   key: {},                  // speaker label -> voice key; empty for single voice
   narrSpeed: 1.0,
   // gamebook: true,        // only for choice books: intro line on track 0 and "The end."
+  // introLine: 'Book 1 of My Series.', // with gamebook: replaces the title track's second line ("Play the tracks in order."); false drops it
+  // endLine: 'beforeNotes', // with gamebook: say "The end." before the closing notes (e.g. a crisis note), not after them. Default 'afterNotes'.
+  // notesStart: '^If you are struggling', // regex for the first line of those notes; needed by 'beforeNotes'
 }
