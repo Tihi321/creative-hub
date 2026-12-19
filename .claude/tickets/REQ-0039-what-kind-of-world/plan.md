@@ -1,9 +1,9 @@
 ---
-status: approved
+status: done
 request: REQ-0039
 repos: [creative-hub, taleidea]
 branch: none (content production; commits only on the user's word)
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # REQ-0039: "What Kind of World", a two-book mirrored series
