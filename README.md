@@ -81,6 +81,8 @@ VN Studio can also use Google Flow through flow-music-mcp (`art`, `voice` and `m
 
 `.mcp.json` registers all eight MCP servers for Claude sessions opened in this folder (all over HTTP). A server that is down when the session starts stays disconnected until you reconnect it with `/mcp` or restart the session.
 
+Setting up a new books-only machine (Scriptorium, Book Translator, the ACP proxy with cloud models, publishing to Taleidea and Tale Library): [docs/setup-books-machine.md](docs/setup-books-machine.md).
+
 ## Folder
 
 - `services.json`: the registry `hub.ps1` reads (ports, start commands, warnings).
