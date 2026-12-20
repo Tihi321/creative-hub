@@ -187,3 +187,12 @@ Not in the published book: Scriptorium has back matter only for the `idea-fable`
 - Revision id: 358f8ce0-fb8b-4f5a-9fd5-32f385202971; published at 2026-12-19T20:14:03.832Z
 - Audio: 12 chapter tracks, 163 min; EPUB true
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## 2026-12-20 read-along revision (TAL-0073)
+
+- Revision id: 608030a7-73c0-43e6-91c3-459e28a79999 (replaces 358f8ce0-fb8b-4f5a-9fd5-32f385202971); live, GET /v1/stories/the-bottom-of-the-curve 200
+- Pack hash: sha256:58d2af86399348b4980038a5c3d2c539bcfcdbed4e74d09fa9fab5563e70aa9a (equals the local packHash; the publish endpoint answers already_published with this revision for it)
+- Categories: literary (unchanged)
+- Chapter 12 now has read-along: the afterword "The research behind this story" (c12.p078-p087) stays in the text but is not timed. Audio unchanged.
+- Uploaded by `add-book the-bottom-of-the-curve --prod --no-import` from taleidea master 2ded2cc (merge of TAL-0073), exit 0; log taleidea/.claude/temp/pub/tal0073-the-bottom-of-the-curve.log.
+- Not yet checked by a person: chapter 12 highlight in the web reader (UNTESTED).

@@ -211,3 +211,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - `one-day-back-a-month-ch01.mp3`: 684 s -> 664 s; integrated loudness unchanged (ebur128, old = new). Whisper (small.en, tx.py 0 30) starts with the story: "Calamber kept two columns for trouble ...". Not listened to by a person.
 - Backup of the old track and work JSON: `.claude/temp/audio-meta-fix-backup/one-day-back-a-month/` (`*.bak-meta`). `node scripts/audio-library.mjs` re-run.
 - Taleidea: the published pack still has the old audio. Re-run `add-book one-day-back-a-month` (import + align + upload + publish) to replace it.
+
+## 2026-12-20 audio re-render revision
+
+- Uploaded the re-rendered ch01 (no spoken front matter) with `add-book one-day-back-a-month --prod --no-import` from taleidea master dfc1e14, after a local `story-kit import-scriptorium` + `align` + `validate` (0 errors) + `add-book --dry-run --no-import` (exit 0). Upload exit 0: 5 files, epub uploaded, published.
+- Revision id: 60247af8-ad35-43e3-8f19-8b68c2740af0 -> c51c2ed3-08b2-421f-8acd-39412aae66f9. Pack hash sha256:f13a438650f8cb8afb5e6442ec0aa3a98e99373e44a564c8bed746967c018cab; the idempotent publish check answers `already_published` with the live revision. Categories unchanged: ideas-fables, ideas-science, literary.
+- c01 align (unchanged gates): aligned, 664 s, coverage 1, outliers 0, zero-length 0.0175, mismatch 0, no fallback.
+- Log: `C:/projects/Personal/taleidea/.claude/temp/pub/meta-fix-one-day-back-a-month.log`. Token not in any log (grep: 0 hits).
+- UNTESTED: nobody has played the new c01 in the reader yet.

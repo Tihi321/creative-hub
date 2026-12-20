@@ -176,3 +176,12 @@ Polish 1 (2026-12-19, backups `.claude/temp/REQ-0039/polish1/`): D1 resolved by 
 - Audio: 12 chapter tracks, 164 min; EPUB true
 - Series: What Kind of World (book 2 of 2); min age 16; content note set
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## 2026-12-20 read-along revision (TAL-0073)
+
+- Revision id: af95b15e-c2d6-4cf7-af88-3d0273f9ff9d (replaces 38a806d4-74ef-4e6b-84e4-aa4c86fe8168); live, GET /v1/stories/who-keeps-the-lights 200
+- Pack hash: sha256:91a4bd7795e18c4489b7e334b04545865cee1145095a30acf7af06cf89416292 (equals the local packHash; the publish endpoint answers already_published with this revision for it)
+- Categories: dystopian-futures, literary (unchanged)
+- Chapter 12 now has read-along: the afterword "The research behind this story" (c12.p054-p067; the crisis note c12.p052 stays timed) stays in the text but is not timed. Audio unchanged.
+- Uploaded by `add-book who-keeps-the-lights --prod --no-import` from taleidea master 2ded2cc (merge of TAL-0073), exit 0; log taleidea/.claude/temp/pub/tal0073-who-keeps-the-lights.log.
+- Not yet checked by a person: chapter 12 highlight in the web reader (UNTESTED).

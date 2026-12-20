@@ -205,3 +205,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - `the-ring-in-the-drawer-ch01.mp3`: 824 s -> 799 s; integrated loudness unchanged (ebur128, old = new). Whisper (small.en, tx.py 0 30) starts with the story: "At six, two short notes from the alarm ...". Not listened to by a person.
 - Backup of the old track and work JSON: `.claude/temp/audio-meta-fix-backup/the-ring-in-the-drawer/` (`*.bak-meta`). `node scripts/audio-library.mjs` re-run.
 - Taleidea: the published pack still has the old audio. Re-run `add-book the-ring-in-the-drawer` (import + align + upload + publish) to replace it.
+
+## 2026-12-20 audio re-render revision
+
+- Uploaded the re-rendered ch01 (no spoken front matter) with `add-book the-ring-in-the-drawer --prod --no-import` from taleidea master dfc1e14, after a local `story-kit import-scriptorium` + `align` + `validate` (0 errors) + `add-book --dry-run --no-import` (exit 0). Upload exit 0: 5 files, epub uploaded, published.
+- Revision id: 280778a2-d0f2-46d0-abfd-6116f8ffedc7 -> f7a97e4c-d57d-484b-8bcd-743771265658. Pack hash sha256:d8e50dc987dbaa0383180e5363e9d9642e3672300715e27660ab4f5ea9810996; the idempotent publish check answers `already_published` with the live revision. Categories unchanged: ideas-fables, ideas-human-nature, literary.
+- c01 align (unchanged gates): aligned, 799 s, coverage 1, outliers 0.0227, zero-length 0.0159, mismatch 0, no fallback.
+- Log: `C:/projects/Personal/taleidea/.claude/temp/pub/meta-fix-the-ring-in-the-drawer.log`. Token not in any log (grep: 0 hits).
+- UNTESTED: nobody has played the new c01 in the reader yet.

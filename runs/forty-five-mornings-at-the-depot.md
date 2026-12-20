@@ -204,3 +204,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - `forty-five-mornings-at-the-depot-ch01.mp3`: 717 s -> 698 s; integrated loudness unchanged (ebur128, old = new). Whisper (small.en, tx.py 0 30) starts with the story: "At 5.48, Wilf Pardo closed the dispatch ledger ...". Not listened to by a person.
 - Backup of the old track and work JSON: `.claude/temp/audio-meta-fix-backup/forty-five-mornings-at-the-depot/` (`*.bak-meta`). `node scripts/audio-library.mjs` re-run.
 - Taleidea: the published pack still has the old audio. Re-run `add-book forty-five-mornings-at-the-depot` (import + align + upload + publish) to replace it.
+
+## 2026-12-20 audio re-render revision
+
+- Uploaded the re-rendered ch01 (no spoken front matter) with `add-book forty-five-mornings-at-the-depot --prod --no-import` from taleidea master dfc1e14, after a local `story-kit import-scriptorium` + `align` + `validate` (0 errors) + `add-book --dry-run --no-import` (exit 0). Upload exit 0: 5 files, epub uploaded, published.
+- Revision id: 7eacf7f3-7f37-4ac0-b389-07fed2dbb29f -> 6b02dfe6-b661-4238-9e10-736a390489c3. Pack hash sha256:4049b7858d2e3cc3a9efed94f4c4389e110aa5f609e2691ef7ca1bcfca4d819c; the idempotent publish check answers `already_published` with the live revision. Categories unchanged: ideas-fables, ideas-science, literary.
+- c01 align (unchanged gates): aligned, 698 s, coverage 1, outliers 0, zero-length 0.0492, mismatch 0, no fallback. Uses the TAL-0075 hints (`debrief: true, originalSplit: false`); this revision is also the first upload of the TAL-0075 read-along. The words file has 73 keys, all `c01.p*` (no debrief words); the story starts at 0.14 s ("At 5:48") and ends at 541.62 s ("finger."), the unwritten debrief starts at 542.62 s ("What just happened").
+- Log: `C:/projects/Personal/taleidea/.claude/temp/pub/meta-fix-forty-five-mornings-at-the-depot.log`. Token not in any log (grep: 0 hits).
+- UNTESTED: nobody has played the new c01 in the reader yet.

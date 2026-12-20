@@ -204,3 +204,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - `the-thirteen-answers-ch01.mp3`: 788 s -> 768 s; integrated loudness unchanged (ebur128, old = new). Whisper (small.en, tx.py 0 30) starts with the story: "Effie Maddock drew a line under the title ...". Not listened to by a person.
 - Backup of the old track and work JSON: `.claude/temp/audio-meta-fix-backup/the-thirteen-answers/` (`*.bak-meta`). `node scripts/audio-library.mjs` re-run.
 - Taleidea: the published pack still has the old audio. Re-run `add-book the-thirteen-answers` (import + align + upload + publish) to replace it.
+
+## 2026-12-20 audio re-render revision
+
+- Uploaded the re-rendered ch01 (no spoken front matter) with `add-book the-thirteen-answers --prod --no-import` from taleidea master dfc1e14, after a local `story-kit import-scriptorium` + `align` + `validate` (0 errors) + `add-book --dry-run --no-import` (exit 0). Upload exit 0: 5 files, epub uploaded, published.
+- Revision id: 3acc1c61-ca9a-42f0-80a2-102fd5cbc339 -> 625164fe-39f3-4818-9307-87272f4cb00f. Pack hash sha256:3970e47c2f705d2303e4ad78641987b69068ceb160225d291a470ef1d9d886b1; the idempotent publish check answers `already_published` with the live revision. Categories unchanged: ideas-fables, ideas-human-nature, literary.
+- c01 align (unchanged gates): aligned, 768 s, coverage 1, outliers 0, zero-length 0.0152, mismatch 0, no fallback.
+- Log: `C:/projects/Personal/taleidea/.claude/temp/pub/meta-fix-the-thirteen-answers.log`. Token not in any log (grep: 0 hits).
+- UNTESTED: nobody has played the new c01 in the reader yet.

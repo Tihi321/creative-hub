@@ -161,3 +161,12 @@ Polish 1 (2026-12-19, backups `.claude/temp/REQ-0039/polish1/`): D3 resolved: ch
 - Audio: 12 chapter tracks, 172 min; EPUB true
 - Series: What Kind of World (book 1 of 2); min age 16; content note set
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## 2026-12-20 read-along revision (TAL-0073)
+
+- Revision id: 7dcc01fa-21b4-4f88-894f-0bac23e69c20 (replaces 8ea3c6f1-dc40-4fdd-9c81-cbf9551e5aea); live, GET /v1/stories/the-work-of-staying 200
+- Pack hash: sha256:0876fccaebea91d1e8f9cb7e881412b32edeaee0c0b7596aa1b3d2aa06e6014b (equals the local packHash; the publish endpoint answers already_published with this revision for it)
+- Categories: dystopian-futures, literary (unchanged)
+- Chapter 12 now has read-along: the afterword "The research behind this story" (c12.p058-p072; the crisis note c12.p056 stays timed) stays in the text but is not timed. Audio unchanged.
+- Uploaded by `add-book the-work-of-staying --prod --no-import` from taleidea master 2ded2cc (merge of TAL-0073), exit 0; log taleidea/.claude/temp/pub/tal0073-the-work-of-staying.log.
+- Not yet checked by a person: chapter 12 highlight in the web reader (UNTESTED).

@@ -188,3 +188,12 @@ Same as D: not in the book; no novella back-matter mechanism (see handoff.md T4)
 - Revision id: f8596871-3ddb-4798-b176-76f46498719e; published at 2026-12-19T20:05:30.572Z
 - Audio: 12 chapter tracks, 146 min; EPUB true
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## 2026-12-20 read-along revision (TAL-0073)
+
+- Revision id: 8cdc76a2-fd0a-44ee-b187-48d6065f355d (replaces f8596871-3ddb-4798-b176-76f46498719e); live, GET /v1/stories/load-bearing 200
+- Pack hash: sha256:3cf35838fa596c8363dde4211ecad5c76d38d5c3cb42c8aa81f6ff55991909e4 (equals the local packHash; the publish endpoint answers already_published with this revision for it)
+- Categories: literary, thriller (thriller added in this revision)
+- Chapter 12 now has read-along: the afterword "The research behind this story" (c12.p074-p083) stays in the text but is not timed. Audio unchanged.
+- Uploaded by `add-book load-bearing --prod --no-import` from taleidea master 2ded2cc (merge of TAL-0073), exit 0; log taleidea/.claude/temp/pub/tal0073-load-bearing.log.
+- Not yet checked by a person: chapter 12 highlight in the web reader (UNTESTED).

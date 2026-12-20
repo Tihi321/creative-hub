@@ -288,3 +288,12 @@ Not verified: nobody has read or listened; no --prod; not committed. No whisper 
 - Revision id: b7f6ef4e-5be2-4dd1-b9d3-11d04505c341; published at 2026-12-19T20:40:55.469Z
 - Audio: 12 chapter tracks, 192 min; EPUB true
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## 2026-12-20 read-along revision (TAL-0073)
+
+- Revision id: c46a8ba1-a6fe-4cd9-8a90-f9998c6d1483 (replaces b7f6ef4e-5be2-4dd1-b9d3-11d04505c341); live, GET /v1/stories/the-quiet-side-of-the-river 200
+- Pack hash: sha256:daae7c8b7a9812fbf78e67656c051d7132e5e4614e2d0bee0b8f002ee8e965aa (equals the local packHash; the publish endpoint answers already_published with this revision for it)
+- Categories: dystopian-futures, literary (unchanged)
+- Chapter 12 now has read-along: the afterword "The research behind this story" (c12.p143-p155) stays in the text but is not timed. Audio unchanged.
+- Uploaded by `add-book the-quiet-side-of-the-river --prod --no-import` from taleidea master 2ded2cc (merge of TAL-0073), exit 0; log taleidea/.claude/temp/pub/tal0073-the-quiet-side-of-the-river.log.
+- Not yet checked by a person: chapter 12 highlight in the web reader (UNTESTED).
