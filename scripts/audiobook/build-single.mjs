@@ -4,7 +4,7 @@
 // config.gamebook=true keeps the gamebook extras (intro line on track 0, "The end." closing); default false = plain fable.
 // config.introLine: with gamebook, a string replaces the title track's second line, false drops it; default keeps the standard line.
 // config.endLine='beforeNotes' with config.notesStart (regex) puts "The end." before back-matter notes (crisis note) instead of at the chapter end; default 'afterNotes'.
-import fs from 'fs'; import os from 'os'; import path from 'path'; import {fileURLToPath,pathToFileURL} from 'url'; import {spawnSync} from 'child_process'; import {init,call} from './mcp.mjs'
+import fs from 'fs'; import os from 'os'; import path from 'path'; import {fileURLToPath,pathToFileURL} from 'url'; import {spawnSync} from 'child_process'; import {init,call} from './mcp.mjs'; import {stripFrontMatter,looksLikeFrontMatter} from './text.mjs'
 const slugArg=process.argv[2]; const cmd=process.argv[3]; const rest=process.argv.slice(4)
 const ROOT=(process.env.SCRIPTORIUM_ROOT||(os.homedir()+'/Scriptorium')).replace(/\\/g,'/'); const WORK=(process.env.AUDIOBOOK_WORK||'C:/ab').replace(/\\/g,'/')
 const here=`${WORK}/${slugArg}/drama`; const cfg=(await import(pathToFileURL(`${here}/config.mjs`).href)).default
@@ -17,12 +17,13 @@ const ol=fs.readFileSync(`${B}/outline.md`,'utf8'); const choices={}; const chap
  m=l.match(/^        to: (\d+)/);if(m&&cur){choices[cur].push({text:txt,to:+m[1]})}}}
 const clean=t=>t.replace(/\*\*([^*]+)\*\*/g,'$1').replace(/\*([^*]+)\*/g,'$1').replace(/(^|[\s(])_([^_]+)_(?=[\s.,;:!?)]|$)/g,'$1$2').replace(/\[\^?\d+\]/g,'').trim()
 const lc=s=>s.charAt(0).toLowerCase()+s.slice(1)
-const unattributed=[]; const problems=[]
+const unattributed=[]; const problems=[]; const frontMatter=[]
 function chapter(n){
-  const nn=String(n).padStart(2,'0'); const raw=fs.readFileSync(`${B}/chapters/ch-${nn}.md`,'utf8').replace(/^---\n[\s\S]*?\n---\n/,'')
+  const nn=String(n).padStart(2,'0'); const raw=stripFrontMatter(fs.readFileSync(`${B}/chapters/ch-${nn}.md`,'utf8'))
   const segs=[]; const push=(v,text,pre)=>{ if(!text)return; const l=segs[segs.length-1]
     if(v==='NARR'&&l&&l.v==='NARR'&&!pre&&!l.post){l.text+='\n\n'+text}else segs.push({v,text,pre:pre||0})}
   const af=`${W}/attributed/ch-${nn}.json`; const att=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,'utf8')).segments:null
+  if(att&&att.length&&looksLikeFrontMatter(att[0].text))frontMatter.push(`ch${nn} attributed/ch-${nn}.json starts with front matter ("${att[0].text.slice(0,30)}"); re-run narr-only.mjs`)
   // endLine:'beforeNotes' (+ notesStart): "The end." goes before the first segment matching notesStart (back-matter such as a crisis note), then the notes follow after a 1.5 s pause. Default 'afterNotes' = end of the chapter.
   const endBefore=cfg.endLine==='beforeNotes'&&cfg.notesStart&&att&&cfg.gamebook&&!choices[n].length&&(Object.values(choices).some(a=>a.length)||n===Math.max(...chapNums))
   const notesRe=endBefore?new RegExp(cfg.notesStart):null; let endPlaced=!!(endBefore&&att.some(x=>x.text==='The end.')); if(endBefore&&!endPlaced&&!att.some(x=>notesRe.test(clean(x.text))))problems.push(`ch${nn} notesStart not found, "The end." stays at the end`)
@@ -49,6 +50,8 @@ function chapter(n){
 const all={}; for(const n of chapNums)all[n]=chapter(n)
 all[0]=[{v:'NARR',text:`${title}, by ${byline}.`,pre:0,i:0,file:`${W}/ch00/s000.wav`},...(cfg.gamebook&&cfg.introLine!==false?[{v:'NARR',text:typeof cfg.introLine==='string'?cfg.introLine:`${Object.values(choices).some(a=>a.length)?'When a chapter ends with a choice, play the track it names.':'Play the tracks in order.'}`,pre:0.4,i:1,file:`${W}/ch00/s001.wav`}]:[])]
 const speed=v=>narrSpeed
+problems.push(...frontMatter)
+if(frontMatter.length&&cmd!=='plan'){console.log('FRONT MATTER',frontMatter);process.exit(1)}
 if(cmd==='plan'){fs.writeFileSync(`${W}/segs.json`,JSON.stringify(all,null,1));for(const n in all){const w=all[n].reduce((a,s)=>a+s.text.split(/\s+/).length,0);const by={};all[n].forEach(s=>by[s.v]=(by[s.v]||0)+1);console.log(n,all[n].length,w,JSON.stringify(by))}
   console.log('UNATTRIBUTED',unattributed,'PROBLEMS',problems);console.log(JSON.stringify(choices))}
 if(cmd==='render'){await init(); const chs=rest.length?rest.map(Number):Object.keys(all).map(Number).sort((a,b)=>a-b)

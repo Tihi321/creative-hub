@@ -196,3 +196,11 @@ Not verified: nobody has read the story or listened to anything; quiz distractor
 - Revision id: 3acc1c61-ca9a-42f0-80a2-102fd5cbc339; published at 2026-12-19T19:56:14.699Z
 - Audio: 1 chapter tracks, 13 min; EPUB true
 - Published by add-book --prod from taleidea master (REQ-0042); kit commit 1fa4639.
+
+## Audio fix: front matter read aloud (2026-12-20)
+
+- Bug: `chapters/ch-01.md` has CRLF line endings, so the front-matter strip in `scripts/audiobook/narr-only.mjs` (and `build-single.mjs`) missed it and the track opened with about 19-25 s of spoken metadata ("kind chapter n1 title ... humanizer result rewritten"). Fixed in `scripts/audiobook/text.mjs` (normalises CRLF/BOM before stripping; `build-single` now refuses a stale attributed JSON that starts with front matter).
+- Re-rendered ch01 only, same voice af_sky, Kokoro through VibeTTS, speed 1.0, same drop regex `^\*\*Sources\*\*`: `narr-only.mjs`, `build-single.mjs plan / render 1 / join`. The new attributed text equals the old one minus the front-matter segments. Title track byte-identical (same md5).
+- `the-thirteen-answers-ch01.mp3`: 788 s -> 768 s; integrated loudness unchanged (ebur128, old = new). Whisper (small.en, tx.py 0 30) starts with the story: "Effie Maddock drew a line under the title ...". Not listened to by a person.
+- Backup of the old track and work JSON: `.claude/temp/audio-meta-fix-backup/the-thirteen-answers/` (`*.bak-meta`). `node scripts/audio-library.mjs` re-run.
+- Taleidea: the published pack still has the old audio. Re-run `add-book the-thirteen-answers` (import + align + upload + publish) to replace it.
